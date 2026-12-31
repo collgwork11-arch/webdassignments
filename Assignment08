@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Links Demo</title>
+    <style>
+        .space {
+            height: 500px;
+        }
+    </style>
+</head>
+<body id="top">
+
+    <p>Links demo</p>
+
+    <a href="https://www.google.com" target="_blank">
+        External link
+    </a>
+    <br>
+
+    <a href="#bottom">Jump to bottom</a>
+    <br>
+
+    <a href="mailto:info@example.com">Email us</a>
+    <br>
+
+    <a href="https://www.example.com" title="Visit Example">
+        Logo
+        <img src="logo.png" alt="College logo" width="70">
+    </a>
+
+    <div class="space"></div>
+
+    <p id="bottom">
+        Bottom.
+        <a href="#top">Back to top</a>
+    </p>
+
+</body>
+</html> 
+
+
